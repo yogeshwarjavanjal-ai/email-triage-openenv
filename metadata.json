@@ -1,0 +1,5 @@
+{
+  "name": "Email Triage OpenEnv",
+  "description": "A real-world OpenEnv environment for an AI agent to learn email triage, scheduling, and conflict resolution.",
+  "requestFramePermissions": []
+}
